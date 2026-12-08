@@ -1,0 +1,9 @@
+name: "o-ru"
+displayName: "Omaloon RU translate."
+subtitle: "Subtitle"
+author: "mimithecat837"
+description: "Adds RU translation to Omaloon mod."
+version: "0.1 (Omaloon - 0.1.2A Alpha Indev 9)"
+minGameVersion: "160.7"
+dependencies: ["omaloon"]
+hidden: false
